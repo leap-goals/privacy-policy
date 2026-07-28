@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー / Privacy Policy | Leap Goals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F5F4F9;
+    --surface:#FFFFFF;
+    --surface-recessed:#EEEDF4;
+    --t1:#2C2536;
+    --t2:#5C5470;
+    --t3:#9E9AB0;
+    --acc:#B39DDB;
+    --acc-deep:#7E57C2;
+    --acc-soft:#EDE7F6;
+    --acc-border:#D1C4E9;
+    --border:#DDD9EA;
+    --ok:#2E7D32;
+    --ok-soft:#E8F5E9;
+    --radius-lg:20px;
+    --radius-md:14px;
+    --radius-sm:9px;
+    --serif-jp:'Zen Kaku Gothic New', 'Hiragino Sans', sans-serif;
+    --body-jp:'Noto Sans JP', 'Hiragino Sans', sans-serif;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--t1);
+    font-family:var(--body-jp);
+    font-size:15px;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:var(--acc-deep); text-decoration-thickness:1px; text-underline-offset:2px; }
+  a:focus-visible, button:focus-visible, .toc-link:focus-visible{
+    outline:2.5px solid var(--acc-deep);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+
+  .wrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- Header ---------- */
+  .site-header{
+    padding:22px 0;
+    border-bottom:1px solid var(--border);
+    background:rgba(245,244,249,0.86);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:20;
+  }
+  .site-header .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--serif-jp);
+    font-weight:700;
+    font-size:17px;
+    letter-spacing:-0.01em;
+    color:var(--t1);
+  }
+  .brand-mark{
+    width:30px; height:30px;
+    flex-shrink:0;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .app-icon{
+    width:30px; height:30px;
+    object-fit:contain;
+  }
+  .header-right{
+    display:flex;
+    align-items:center;
+    gap:16px;
+  }
+  .lang-switch{
+    font-size:13px;
+    font-weight:700;
+  }
+  .lang-switch a{
+    color:var(--t3);
+    text-decoration:none;
+    padding:4px;
+    transition:color .15s ease;
+  }
+  .lang-switch a:hover{ color:var(--acc-deep); }
+  .header-meta{
+    font-size:13px;
+    color:var(--t3);
+    border-left:1px solid var(--border);
+    padding-left:16px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:76px 0 64px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.14em;
+    color:var(--acc-deep);
+    background:var(--acc-soft);
+    border:1px solid var(--acc-border);
+    padding:6px 14px;
+    border-radius:99px;
+    margin-bottom:22px;
+  }
+  h1{
+    font-family:var(--serif-jp);
+    font-size:clamp(30px, 4.2vw, 46px);
+    font-weight:900;
+    letter-spacing:-0.02em;
+    line-height:1.25;
+    margin:0 0 30px;
+    color:var(--t1);
+  }
+  .hero-facts{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 28px;
+    font-size:13px;
+    color:var(--t3);
+  }
+  .hero-facts strong{
+    color:var(--t1);
+    font-weight:600;
+  }
+
+  /* ---------- Layout: TOC + content ---------- */
+  .content-area{
+    padding-bottom:96px;
+  }
+  .content-grid{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:64px;
+    align-items:start;
+  }
+
+  .toc{
+    position:sticky;
+    top:96px;
+  }
+  .toc-title{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:0.12em;
+    color:var(--t3);
+    margin:0 0 14px;
+  }
+  .toc-list{
+    list-style:none;
+    margin:0; padding:0;
+    border-left:1.5px solid var(--border);
+  }
+  .toc-link{
+    display:block;
+    padding:7px 0 7px 16px;
+    margin-left:-1.5px;
+    border-left:1.5px solid transparent;
+    font-size:13px;
+    color:var(--t2);
+    text-decoration:none;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .toc-link:hover{ color:var(--acc-deep); border-left-color:var(--acc-border); }
+
+  main{ min-width:0; }
+
+  .policy-section{
+    padding:40px 0;
+    border-top:1px solid var(--border);
+    scroll-margin-top:90px;
+  }
+  .policy-section:first-child{ border-top:none; padding-top:0; }
+
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    gap:16px;
+    margin-bottom:18px;
+  }
+  .section-num{
+    font-family:var(--serif-jp);
+    font-weight:900;
+    font-size:14px;
+    color:var(--acc-deep);
+    background:var(--acc-soft);
+    border:1px solid var(--acc-border);
+    width:32px; height:32px;
+    border-radius:10px;
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  h2{
+    font-family:var(--serif-jp);
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    margin:0;
+    color:var(--t1);
+  }
+
+  .policy-section p{
+    color:var(--t2);
+    margin:0 0 16px;
+  }
+  .policy-section p:last-child{ margin-bottom:0; }
+
+  .policy-list{
+    list-style:none;
+    margin:0 0 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .policy-list li{
+    position:relative;
+    padding-left:22px;
+    color:var(--t2);
+  }
+  .policy-list li::before{
+    content:"";
+    position:absolute;
+    left:0; top:9px;
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--acc);
+  }
+  .policy-list strong{
+    display:block;
+    color:var(--t1);
+    font-weight:600;
+    margin-bottom:3px;
+  }
+
+  /* Guarantee highlight card */
+  .guarantee{
+    margin-top:24px;
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+    background:var(--surface);
+    border:1.5px solid var(--acc-border);
+    border-radius:var(--radius-md);
+    padding:22px 24px;
+    box-shadow:0 1px 0 rgba(44,37,54,0.02);
+  }
+  .guarantee-icon{
+    flex-shrink:0;
+    width:38px; height:38px;
+    border-radius:11px;
+    background:linear-gradient(155deg, var(--acc) 0%, var(--acc-deep) 100%);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .guarantee-icon svg{ width:19px; height:19px; }
+  .guarantee-body strong{
+    display:block;
+    font-size:14px;
+    color:var(--t1);
+    margin-bottom:4px;
+  }
+  .guarantee-body p{
+    margin:0;
+    font-size:13.5px;
+    color:var(--t2);
+  }
+
+  .disclaimer-box{
+    background:var(--surface-recessed);
+    border-radius:var(--radius-md);
+    padding:20px 24px;
+    font-size:13.5px;
+    color:var(--t2);
+  }
+  .disclaimer-box p{ margin:0; color:var(--t2); }
+
+  /* ---------- Feedback CTA ---------- */
+  .feedback-cta{
+    margin-top:44px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    background:var(--acc-soft);
+    border:1.5px solid var(--acc-border);
+    border-radius:var(--radius-lg);
+    padding:28px 32px;
+  }
+  .feedback-cta-text strong{
+    display:block;
+    font-size:15px;
+    color:var(--t1);
+    margin-bottom:5px;
+  }
+  .feedback-cta-text p{
+    margin:0;
+    font-size:13px;
+    color:var(--t2);
+  }
+  .feedback-button{
+    flex-shrink:0;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:var(--acc-deep);
+    color:#fff;
+    font-size:13.5px;
+    font-weight:600;
+    text-decoration:none;
+    padding:13px 22px;
+    border-radius:99px;
+    transition:background .15s ease, transform .15s ease;
+  }
+  .feedback-button:hover{ background:#6A44A8; transform:translateY(-1px); }
+  .feedback-button svg{ width:15px; height:15px; }
+
+  /* Language Separator */
+  .lang-divider {
+    border: none;
+    border-top: 1.5px dashed var(--border);
+    margin: 80px 0;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    border-top:1px solid var(--border);
+    padding:32px 0 40px;
+  }
+  footer .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .footer-note{
+    font-size:12px;
+    color:var(--t3);
+  }
+  .back-to-top{
+    font-size:12px;
+    color:var(--t2);
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+  }
+  .back-to-top:hover{ color:var(--acc-deep); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .content-grid{ grid-template-columns:1fr; gap:0; }
+    .toc{
+      position:static;
+      margin-bottom:36px;
+      padding-bottom:20px;
+      border-bottom:1px solid var(--border);
+    }
+    .toc-list{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      border-left:none;
+    }
+    .toc-link{
+      border:1px solid var(--border);
+      border-radius:99px;
+      padding:6px 13px;
+      margin-left:0;
+    }
+    .toc-link:hover{ border-color:var(--acc-border); }
+    .header-meta { display:none; }
+  }
+
+  @media (max-width:520px){
+    .wrap{ padding:0 20px; }
+    .hero{ padding:48px 0 40px; }
+    .guarantee{ flex-direction:column; }
+    .feedback-cta{ flex-direction:column; align-items:flex-start; padding:24px; }
+    .feedback-button{ width:100%; justify-content:center; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="leap goals icon.png" alt="Leap Goals" class="app-icon">
+      </span>
+      Leap Goals
+    </div>
+    <div class="header-right">
+      <div class="lang-switch">
+        <a href="#ja">日本語</a> / <a href="#en">English</a>
+      </div>
+      <div class="header-meta">最終更新日：2026年7月28日</div>
+    </div>
+  </div>
+</header>
+
+<!-- ==========================================
+     日本語版セクション
+=========================================== -->
+<div id="ja">
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">PRIVACY POLICY</span>
+      <h1>プライバシーポリシー</h1>
+      <div class="hero-facts">
+      </div>
+    </div>
+  </section>
+
+  <div class="content-area">
+    <div class="wrap content-grid">
+      <nav class="toc" aria-label="目次">
+        <p class="toc-title">目次</p>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#ja-s1">01. 個人情報の非収集</a></li>
+          <li><a class="toc-link" href="#ja-s2">02. データの保存とセキュリティ</a></li>
+          <li><a class="toc-link" href="#ja-s3">03. バックアップと復元</a></li>
+          <li><a class="toc-link" href="#ja-s4">04. 免責事項</a></li>
+          <li><a class="toc-link" href="#ja-s5">05. ポリシーの変更</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <article class="policy-section" id="ja-s1">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">01</span>
+            <h2>基本方針（個人情報の非収集）</h2>
+          </div>
+          <p>
+            本アプリは、氏名、メールアドレス、電話番号、位置情報など、個人を特定できるいかなる情報（個人情報）も収集および追跡しません。本アプリの利用にあたってユーザー登録やアカウント作成は不要であり、匿名のまま安全にご利用いただけます。
+          </p>
+          <p>
+            なお、アプリ内でゴール設定をした際に発行される架空の搭乗券「Leap Pass」の演出において、搭乗者名（Passenger Name）として名前を記載する機能がありますが、これはアプリ内での演出およびユーザー自身の識別を目的としたものであり、入力された名前情報を開発元が収集・蓄積するものではありません。
+          </p>
+        </article>
+
+        <article class="policy-section" id="ja-s2">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">02</span>
+            <h2>データの保存とセキュリティ設計</h2>
+          </div>
+          <p>
+            本アプリで作成・編集されるすべてのデータ（ゴール、設定項目、Leap Passに記載された名前など）は、以下に示す厳格なセキュリティ方針に基づいて管理されます。
+          </p>
+          <ul class="policy-list">
+            <li>
+              <strong>デバイス内ローカル保存の徹底</strong>
+              入力されたデータは、ユーザーが所有するiPhoneの内部ストレージ（ローカル領域）にのみ暗号化して保存されます。
+            </li>
+            <li>
+              <strong>通信機能の限定</strong>
+              本アプリには、開発元や第三者の外部サーバーと通信してデータを共有・蓄積するAPIや機能は一切実装されていません。したがって、ハッキングによるデータ流出や第三者への情報漏洩のリスクは原理的に存在しません。
+            </li>
+          </ul>
+
+          <div class="guarantee">
+            <span class="guarantee-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="11" width="14" height="10" rx="2.5" fill="white"/>
+                <path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="12" cy="16" r="1.6" fill="#7E57C2"/>
+              </svg>
+            </span>
+            <div class="guarantee-body">
+              <strong>セキュリティ・プライバシーに関する保証</strong>
+              <p>本アプリは、外部との通信機能を一切保持していません。入力されたすべてのデータはあなただけのデバイスに留まり、いかなる第三者（開発者を含む）もアクセスすることはできません。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="policy-section" id="ja-s3">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">03</span>
+            <h2>バックアップとデータのインポート・エクスポート</h2>
+          </div>
+          <p>
+            機種変更や端末の紛失に伴うデータ消失リスクに備え、ユーザー自身が主体的にデータを管理できるよう、バックアップの書き出しおよび復元機能を搭載しています。
+          </p>
+          <ul class="policy-list">
+            <li>
+              <strong>エクスポート機能</strong>
+              ユーザーは本アプリ内の設定画面より、自身の暗号化された目標データをファイルとしてローカル（Filesアプリ等）に書き出し（ダウンロード）して保存することができます。
+            </li>
+            <li>
+              <strong>インポート機能</strong>
+              新しい端末へ移行する際、保存したバックアップファイルを読み込ませることで、簡単かつ安全にデータを以前の状態へ復元することができます。
+            </li>
+          </ul>
+        </article>
+
+        <article class="policy-section" id="ja-s4">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">04</span>
+            <h2>免責事項</h2>
+          </div>
+          <div class="disclaimer-box">
+            <p>
+              本アプリは、ユーザー自身が端末上に作成するバックアップデータの管理に関与しません。バックアップファイルの紛失、盗難、破損、または端末自体の不具合によってデータが消失した場合、開発元は一切の責任を負いかねますので、バックアップファイルはご自身で安全に管理してください。
+            </p>
+          </div>
+        </article>
+
+        <article class="policy-section" id="ja-s5">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">05</span>
+            <h2>本ポリシーの変更について</h2>
+          </div>
+          <p>
+            iOSのアップデートやApp Storeの規約変更、Leap Pass演出のような新機能の追加、その他技術的な要因等に伴い、本プライバシーポリシーを合理的な範囲内で改訂することがあります。改訂されたポリシーは、本アプリ内の導線、または公開用Webページを通じて開示され、公開された時点で効力を生じるものとします。
+          </p>
+
+          <div class="feedback-cta">
+            <div class="feedback-cta-text">
+              <strong>ご意見・ご要望をお聞かせください</strong>
+              <p>アプリの改善のため、フィードバックにご協力いただけると嬉しいです。</p>
+            </div>
+            <a class="feedback-button" href="https://forms.gle/3FoVzgjczbHPzuVS8" target="_blank" rel="noopener noreferrer">
+              フィードバックを送る
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+</div>
+
+<hr class="lang-divider">
+
+<!-- ==========================================
+     英語版セクション (English Section)
+=========================================== -->
+<div id="en">
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">PRIVACY POLICY</span>
+      <h1>Privacy Policy</h1>
+      <div class="hero-facts">
+      </div>
+    </div>
+  </section>
+
+  <div class="content-area">
+    <div class="wrap content-grid">
+      <nav class="toc" aria-label="Table of Contents">
+        <p class="toc-title">TABLE OF CONTENTS</p>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#en-s1">01. Non-Collection of Personal Info</a></li>
+          <li><a class="toc-link" href="#en-s2">02. Data Storage & Security</a></li>
+          <li><a class="toc-link" href="#en-s3">03. Data Backup & Restore</a></li>
+          <li><a class="toc-link" href="#en-s4">04. Disclaimer</a></li>
+          <li><a class="toc-link" href="#en-s5">05. Policy Changes</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <article class="policy-section" id="en-s1">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">01</span>
+            <h2>Basic Policy (Non-Collection of Personal Information)</h2>
+          </div>
+          <p>
+            This app does not collect or track any personally identifiable information (personal information) such as names, email addresses, phone numbers, or location data. User registration and account creation are not required to use this app, allowing you to use it safely and anonymously.
+          </p>
+          <p>
+            Please note that the app features a fictional boarding pass, "Leap Pass," issued when a goal is set. While there is a function to enter a name as the "Passenger Name" for visual presentation and the user's own identification purposes, the entered name data is not collected or stored by the developer.
+          </p>
+        </article>
+
+        <article class="policy-section" id="en-s2">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">02</span>
+            <h2>Data Storage and Security Design</h2>
+          </div>
+          <p>
+            All data created and edited within this app (goals, settings, names entered on the Leap Pass, etc.) is managed based on the strict security policy outlined below.
+          </p>
+          <ul class="policy-list">
+            <li>
+              <strong>Strict Local Storage on Device</strong>
+              Entered data is encrypted and saved only on the internal storage (local area) of the iPhone owned by the user.
+            </li>
+            <li>
+              <strong>Limited Communication Functions</strong>
+              This app does not implement any APIs or functions to communicate with external servers of the developer or third parties to share or accumulate data. Therefore, the risk of data leaks from hacking or information leakage to third parties is theoretically nonexistent.
+            </li>
+          </ul>
+
+          <div class="guarantee">
+            <span class="guarantee-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="11" width="14" height="10" rx="2.5" fill="white"/>
+                <path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="12" cy="16" r="1.6" fill="#7E57C2"/>
+              </svg>
+            </span>
+            <div class="guarantee-body">
+              <strong>Security and Privacy Guarantee</strong>
+              <p>This app has absolutely no external communication functions. All entered data remains solely on your device, and no third party (including the developer) can access it.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="policy-section" id="en-s3">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">03</span>
+            <h2>Backup and Data Import/Export</h2>
+          </div>
+          <p>
+            To prepare for the risk of data loss due to changing devices or losing a terminal, the app includes backup export and restore functions so users can proactively manage their data.
+          </p>
+          <ul class="policy-list">
+            <li>
+              <strong>Export Function</strong>
+              Users can export (download) their encrypted goal data as a file to local storage (e.g., the Files app) from the settings screen within the app.
+            </li>
+            <li>
+              <strong>Import Function</strong>
+              When migrating to a new device, data can be easily and safely restored to its previous state by importing the saved backup file.
+            </li>
+          </ul>
+        </article>
+
+        <article class="policy-section" id="en-s4">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">04</span>
+            <h2>Disclaimer</h2>
+          </div>
+          <div class="disclaimer-box">
+            <p>
+              This app is not involved in the management of backup data created by the user on their device. The developer assumes no responsibility in the event of data loss due to the loss, theft, or corruption of backup files, or malfunctions of the device itself. Please manage your backup files securely at your own risk.
+            </p>
+          </div>
+        </article>
+
+        <article class="policy-section" id="en-s5">
+          <div class="section-head">
+            <span class="section-num" aria-hidden="true">05</span>
+            <h2>Changes to this Policy</h2>
+          </div>
+          <p>
+            This privacy policy may be revised within a reasonable scope due to iOS updates, App Store terms changes, addition of new features like the Leap Pass presentation, or other technical factors. The revised policy will be disclosed through links within the app or on a public web page, and will take effect at the time of publication.
+          </p>
+
+          <div class="feedback-cta">
+            <div class="feedback-cta-text">
+              <strong>We value your feedback</strong>
+              <p>We would appreciate your feedback to help us improve the app.</p>
+            </div>
+            <a class="feedback-button" href="https://forms.gle/3FoVzgjczbHPzuVS8" target="_blank" rel="noopener noreferrer">
+              Send Feedback
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span class="footer-note">© 2026 Leap Goals. </span>
+    <a class="back-to-top" href="#top">↑ ページの先頭へ / Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>
